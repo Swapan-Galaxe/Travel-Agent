@@ -1,0 +1,107 @@
+{
+  "Thailand": {
+    "flights": [
+      {"airline": "Thai Airways", "departure": "New York JFK", "arrival": "Bangkok BKK", "duration": "17h 30m", "price": 850, "type": "Non-stop"},
+      {"airline": "Emirates", "departure": "London LHR", "arrival": "Bangkok BKK", "duration": "11h 45m", "price": 650, "type": "Non-stop"},
+      {"airline": "Singapore Airlines", "departure": "Singapore SIN", "arrival": "Bangkok BKK", "duration": "2h 30m", "price": 200, "type": "Non-stop"}
+    ]
+  },
+  "Vietnam": {
+    "flights": [
+      {"airline": "Vietnam Airlines", "departure": "San Francisco SFO", "arrival": "Hanoi HAN", "duration": "16h 20m", "price": 800, "type": "Non-stop"},
+      {"airline": "Qatar Airways", "departure": "London LHR", "arrival": "Hanoi HAN", "duration": "12h 15m", "price": 700, "type": "Non-stop"},
+      {"airline": "Singapore Airlines", "departure": "Singapore SIN", "arrival": "Hanoi HAN", "duration": "3h 15m", "price": 220, "type": "Non-stop"}
+    ]
+  },
+  "Portugal": {
+    "flights": [
+      {"airline": "TAP Air Portugal", "departure": "New York JFK", "arrival": "Lisbon LIS", "duration": "7h 10m", "price": 550, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Lisbon LIS", "duration": "2h 45m", "price": 180, "type": "Non-stop"},
+      {"airline": "Lufthansa", "departure": "Frankfurt FRA", "arrival": "Lisbon LIS", "duration": "3h 00m", "price": 200, "type": "Non-stop"}
+    ]
+  },
+  "Greece": {
+    "flights": [
+      {"airline": "Delta", "departure": "New York JFK", "arrival": "Athens ATH", "duration": "10h 30m", "price": 650, "type": "Non-stop"},
+      {"airline": "Aegean Airlines", "departure": "London LHR", "arrival": "Athens ATH", "duration": "3h 50m", "price": 250, "type": "Non-stop"},
+      {"airline": "Emirates", "departure": "Dubai DXB", "arrival": "Athens ATH", "duration": "5h 15m", "price": 400, "type": "Non-stop"}
+    ]
+  },
+  "Mexico": {
+    "flights": [
+      {"airline": "Aeromexico", "departure": "Los Angeles LAX", "arrival": "Mexico City MEX", "duration": "4h 15m", "price": 350, "type": "Non-stop"},
+      {"airline": "United", "departure": "New York JFK", "arrival": "Cancun CUN", "duration": "4h 00m", "price": 400, "type": "Non-stop"},
+      {"airline": "American Airlines", "departure": "Miami MIA", "arrival": "Cancun CUN", "duration": "1h 45m", "price": 250, "type": "Non-stop"}
+    ]
+  },
+  "Poland": {
+    "flights": [
+      {"airline": "LOT Polish", "departure": "New York JFK", "arrival": "Warsaw WAW", "duration": "9h 00m", "price": 600, "type": "Non-stop"},
+      {"airline": "Lufthansa", "departure": "London LHR", "arrival": "Warsaw WAW", "duration": "2h 30m", "price": 200, "type": "Non-stop"},
+      {"airline": "Ryanair", "departure": "Paris CDG", "arrival": "Krakow KRK", "duration": "2h 15m", "price": 150, "type": "Non-stop"}
+    ]
+  },
+  "Turkey": {
+    "flights": [
+      {"airline": "Turkish Airlines", "departure": "New York JFK", "arrival": "Istanbul IST", "duration": "11h 00m", "price": 700, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Istanbul IST", "duration": "4h 00m", "price": 280, "type": "Non-stop"},
+      {"airline": "Emirates", "departure": "Dubai DXB", "arrival": "Istanbul IST", "duration": "5h 00m", "price": 350, "type": "Non-stop"}
+    ]
+  },
+  "Czech Republic": {
+    "flights": [
+      {"airline": "Czech Airlines", "departure": "New York JFK", "arrival": "Prague PRG", "duration": "9h 15m", "price": 650, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Prague PRG", "duration": "2h 00m", "price": 180, "type": "Non-stop"},
+      {"airline": "Lufthansa", "departure": "Frankfurt FRA", "arrival": "Prague PRG", "duration": "1h 10m", "price": 150, "type": "Non-stop"}
+    ]
+  },
+  "Indonesia": {
+    "flights": [
+      {"airline": "Garuda Indonesia", "departure": "Los Angeles LAX", "arrival": "Jakarta CGK", "duration": "18h 30m", "price": 900, "type": "Non-stop"},
+      {"airline": "Singapore Airlines", "departure": "Singapore SIN", "arrival": "Bali DPS", "duration": "2h 45m", "price": 180, "type": "Non-stop"},
+      {"airline": "Qatar Airways", "departure": "Doha DOH", "arrival": "Jakarta CGK", "duration": "8h 30m", "price": 600, "type": "Non-stop"}
+    ]
+  },
+  "Hungary": {
+    "flights": [
+      {"airline": "Wizz Air", "departure": "London LHR", "arrival": "Budapest BUD", "duration": "2h 30m", "price": 150, "type": "Non-stop"},
+      {"airline": "Lufthansa", "departure": "Frankfurt FRA", "arrival": "Budapest BUD", "duration": "1h 30m", "price": 180, "type": "Non-stop"},
+      {"airline": "Turkish Airlines", "departure": "Istanbul IST", "arrival": "Budapest BUD", "duration": "2h 15m", "price": 200, "type": "Non-stop"}
+    ]
+  },
+  "Morocco": {
+    "flights": [
+      {"airline": "Royal Air Maroc", "departure": "New York JFK", "arrival": "Casablanca CMN", "duration": "7h 30m", "price": 600, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Marrakech RAK", "duration": "3h 40m", "price": 250, "type": "Non-stop"},
+      {"airline": "Air France", "departure": "Paris CDG", "arrival": "Casablanca CMN", "duration": "3h 00m", "price": 220, "type": "Non-stop"}
+    ]
+  },
+  "Colombia": {
+    "flights": [
+      {"airline": "Avianca", "departure": "Miami MIA", "arrival": "Bogota BOG", "duration": "3h 45m", "price": 350, "type": "Non-stop"},
+      {"airline": "American Airlines", "departure": "New York JFK", "arrival": "Cartagena CTG", "duration": "5h 00m", "price": 450, "type": "Non-stop"},
+      {"airline": "Copa Airlines", "departure": "Panama PTY", "arrival": "Medellin MDE", "duration": "1h 30m", "price": 180, "type": "Non-stop"}
+    ]
+  },
+  "Spain": {
+    "flights": [
+      {"airline": "Iberia", "departure": "New York JFK", "arrival": "Madrid MAD", "duration": "7h 30m", "price": 600, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Barcelona BCN", "duration": "2h 15m", "price": 180, "type": "Non-stop"},
+      {"airline": "Vueling", "departure": "Paris CDG", "arrival": "Barcelona BCN", "duration": "1h 50m", "price": 150, "type": "Non-stop"}
+    ]
+  },
+  "Croatia": {
+    "flights": [
+      {"airline": "Croatia Airlines", "departure": "London LHR", "arrival": "Zagreb ZAG", "duration": "2h 30m", "price": 200, "type": "Non-stop"},
+      {"airline": "British Airways", "departure": "London LHR", "arrival": "Dubrovnik DBV", "duration": "3h 00m", "price": 250, "type": "Non-stop"},
+      {"airline": "Lufthansa", "departure": "Frankfurt FRA", "arrival": "Split SPU", "duration": "1h 45m", "price": 180, "type": "Non-stop"}
+    ]
+  },
+  "Peru": {
+    "flights": [
+      {"airline": "LATAM", "departure": "Miami MIA", "arrival": "Lima LIM", "duration": "6h 00m", "price": 500, "type": "Non-stop"},
+      {"airline": "American Airlines", "departure": "New York JFK", "arrival": "Lima LIM", "duration": "8h 30m", "price": 600, "type": "Non-stop"},
+      {"airline": "Avianca", "departure": "Bogota BOG", "arrival": "Lima LIM", "duration": "3h 15m", "price": 280, "type": "Non-stop"}
+    ]
+  }
+}

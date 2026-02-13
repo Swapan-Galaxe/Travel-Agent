@@ -1,0 +1,354 @@
+{
+  "Thailand": {
+    "agents": [
+      {
+        "name": "Bangkok Tours Co.",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Grand Palace & Temples", "duration": "4 hours", "price": 45},
+          {"name": "Floating Market Tour", "duration": "5 hours", "price": 55},
+          {"name": "Night Market Food Tour", "duration": "3 hours", "price": 35}
+        ]
+      },
+      {
+        "name": "Thai Adventures",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Temple Hopping Tour", "duration": "6 hours", "price": 50},
+          {"name": "Street Food Experience", "duration": "3 hours", "price": 30},
+          {"name": "River Cruise & Dinner", "duration": "2 hours", "price": 40}
+        ]
+      }
+    ]
+  },
+  "Vietnam": {
+    "agents": [
+      {
+        "name": "Hanoi Explorer",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Ha Long Bay Cruise", "duration": "8 hours", "price": 70},
+          {"name": "Old Quarter Walking Tour", "duration": "3 hours", "price": 25},
+          {"name": "Cu Chi Tunnels", "duration": "5 hours", "price": 35}
+        ]
+      },
+      {
+        "name": "Vietnam Discovery",
+        "rating": 4.5,
+        "tours": [
+          {"name": "Mekong Delta Tour", "duration": "Full day", "price": 60},
+          {"name": "Food Street Tour", "duration": "4 hours", "price": 45},
+          {"name": "Bike City Tour", "duration": "3 hours", "price": 30}
+        ]
+      }
+    ]
+  },
+  "Portugal": {
+    "agents": [
+      {
+        "name": "Lisbon Walks",
+        "rating": 4.9,
+        "tours": [
+          {"name": "Historic Lisbon Tour", "duration": "4 hours", "price": 40},
+          {"name": "Sintra & Cascais Day Trip", "duration": "8 hours", "price": 65},
+          {"name": "Fado Show & Dinner", "duration": "3 hours", "price": 50}
+        ]
+      },
+      {
+        "name": "Porto Tours",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Wine Tasting Tour", "duration": "5 hours", "price": 60},
+          {"name": "Douro Valley Cruise", "duration": "6 hours", "price": 55},
+          {"name": "Coastal Tour", "duration": "4 hours", "price": 45}
+        ]
+      }
+    ]
+  },
+  "Greece": {
+    "agents": [
+      {
+        "name": "Athens Tours",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Acropolis & Museum", "duration": "4 hours", "price": 55},
+          {"name": "Santorini Sunset Tour", "duration": "5 hours", "price": 70},
+          {"name": "Island Hopping", "duration": "Full day", "price": 85}
+        ]
+      },
+      {
+        "name": "Greek Adventures",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Ancient Sites Tour", "duration": "6 hours", "price": 60},
+          {"name": "Food & Wine Tour", "duration": "4 hours", "price": 50},
+          {"name": "Beach & Boat Tour", "duration": "5 hours", "price": 65}
+        ]
+      }
+    ]
+  },
+  "Mexico": {
+    "agents": [
+      {
+        "name": "Cancun Explorers",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Chichen Itza Tour", "duration": "Full day", "price": 80},
+          {"name": "Cenote Swimming", "duration": "4 hours", "price": 40},
+          {"name": "Tulum Ruins & Beach", "duration": "6 hours", "price": 60}
+        ]
+      },
+      {
+        "name": "Mexico Tours",
+        "rating": 4.5,
+        "tours": [
+          {"name": "Snorkeling Adventure", "duration": "5 hours", "price": 55},
+          {"name": "Tequila Tasting", "duration": "3 hours", "price": 45},
+          {"name": "Mayan Ruins Tour", "duration": "7 hours", "price": 70}
+        ]
+      }
+    ]
+  },
+  "Poland": {
+    "agents": [
+      {
+        "name": "Krakow Tours",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Auschwitz Memorial", "duration": "7 hours", "price": 50},
+          {"name": "Old Town Walking Tour", "duration": "3 hours", "price": 30},
+          {"name": "Salt Mine Tour", "duration": "4 hours", "price": 40}
+        ]
+      },
+      {
+        "name": "Warsaw Guides",
+        "rating": 4.6,
+        "tours": [
+          {"name": "WWII History Tour", "duration": "5 hours", "price": 45},
+          {"name": "Pierogi Cooking Class", "duration": "3 hours", "price": 35},
+          {"name": "Castle Visit", "duration": "4 hours", "price": 40}
+        ]
+      }
+    ]
+  },
+  "Turkey": {
+    "agents": [
+      {
+        "name": "Istanbul Tours",
+        "rating": 4.9,
+        "tours": [
+          {"name": "Hagia Sophia & Blue Mosque", "duration": "4 hours", "price": 40},
+          {"name": "Bosphorus Cruise", "duration": "3 hours", "price": 45},
+          {"name": "Grand Bazaar Tour", "duration": "3 hours", "price": 30}
+        ]
+      },
+      {
+        "name": "Cappadocia Adventures",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Hot Air Balloon Ride", "duration": "3 hours", "price": 150},
+          {"name": "Underground City Tour", "duration": "5 hours", "price": 50},
+          {"name": "Hammam Experience", "duration": "2 hours", "price": 40}
+        ]
+      }
+    ]
+  },
+  "Czech Republic": {
+    "agents": [
+      {
+        "name": "Prague Tours",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Castle & Old Town", "duration": "5 hours", "price": 50},
+          {"name": "Beer Tasting Tour", "duration": "3 hours", "price": 40},
+          {"name": "River Cruise", "duration": "2 hours", "price": 35}
+        ]
+      },
+      {
+        "name": "Czech Guides",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Jewish Quarter Tour", "duration": "3 hours", "price": 45},
+          {"name": "Kutna Hora Day Trip", "duration": "6 hours", "price": 60},
+          {"name": "Night Walking Tour", "duration": "2 hours", "price": 30}
+        ]
+      }
+    ]
+  },
+  "Indonesia": {
+    "agents": [
+      {
+        "name": "Bali Tours",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Temple Tour", "duration": "5 hours", "price": 45},
+          {"name": "Rice Terrace Trek", "duration": "4 hours", "price": 35},
+          {"name": "Volcano Sunrise Hike", "duration": "8 hours", "price": 70}
+        ]
+      },
+      {
+        "name": "Island Adventures",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Snorkeling Trip", "duration": "6 hours", "price": 50},
+          {"name": "Waterfall Tour", "duration": "5 hours", "price": 40},
+          {"name": "Cooking Class", "duration": "3 hours", "price": 35}
+        ]
+      }
+    ]
+  },
+  "Hungary": {
+    "agents": [
+      {
+        "name": "Budapest Tours",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Thermal Bath Experience", "duration": "3 hours", "price": 35},
+          {"name": "Danube River Cruise", "duration": "2 hours", "price": 40},
+          {"name": "Parliament Tour", "duration": "2 hours", "price": 30}
+        ]
+      },
+      {
+        "name": "Hungarian Guides",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Wine Tasting Tour", "duration": "4 hours", "price": 45},
+          {"name": "Castle District Walk", "duration": "3 hours", "price": 35},
+          {"name": "Ruin Bar Tour", "duration": "3 hours", "price": 40}
+        ]
+      }
+    ]
+  },
+  "Morocco": {
+    "agents": [
+      {
+        "name": "Marrakech Tours",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Sahara Desert Safari", "duration": "2 days", "price": 120},
+          {"name": "Medina Walking Tour", "duration": "4 hours", "price": 40},
+          {"name": "Cooking Class", "duration": "3 hours", "price": 50}
+        ]
+      },
+      {
+        "name": "Morocco Explorers",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Atlas Mountains Trek", "duration": "Full day", "price": 60},
+          {"name": "Souk Shopping Tour", "duration": "3 hours", "price": 35},
+          {"name": "Camel Ride Experience", "duration": "2 hours", "price": 45}
+        ]
+      }
+    ]
+  },
+  "Colombia": {
+    "agents": [
+      {
+        "name": "Bogota Tours",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Coffee Farm Tour", "duration": "6 hours", "price": 45},
+          {"name": "City Walking Tour", "duration": "4 hours", "price": 35},
+          {"name": "Salsa Lesson", "duration": "2 hours", "price": 30}
+        ]
+      },
+      {
+        "name": "Cartagena Guides",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Old Town Tour", "duration": "3 hours", "price": 40},
+          {"name": "Island Hopping", "duration": "Full day", "price": 65},
+          {"name": "Street Food Tour", "duration": "3 hours", "price": 35}
+        ]
+      }
+    ]
+  },
+  "Spain": {
+    "agents": [
+      {
+        "name": "Barcelona Tours",
+        "rating": 4.9,
+        "tours": [
+          {"name": "Gaudi Architecture Tour", "duration": "4 hours", "price": 55},
+          {"name": "Tapas & Wine Tour", "duration": "3 hours", "price": 50},
+          {"name": "Gothic Quarter Walk", "duration": "3 hours", "price": 40}
+        ]
+      },
+      {
+        "name": "Madrid Guides",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Prado Museum Tour", "duration": "3 hours", "price": 45},
+          {"name": "Flamenco Show", "duration": "2 hours", "price": 60},
+          {"name": "Royal Palace Tour", "duration": "3 hours", "price": 50}
+        ]
+      }
+    ]
+  },
+  "Croatia": {
+    "agents": [
+      {
+        "name": "Dubrovnik Tours",
+        "rating": 4.8,
+        "tours": [
+          {"name": "City Walls Walk", "duration": "3 hours", "price": 35},
+          {"name": "Island Boat Tour", "duration": "6 hours", "price": 70},
+          {"name": "Game of Thrones Tour", "duration": "4 hours", "price": 55}
+        ]
+      },
+      {
+        "name": "Split Adventures",
+        "rating": 4.7,
+        "tours": [
+          {"name": "Plitvice Lakes Tour", "duration": "Full day", "price": 80},
+          {"name": "Wine Tasting", "duration": "4 hours", "price": 50},
+          {"name": "Coastal Cruise", "duration": "5 hours", "price": 60}
+        ]
+      }
+    ]
+  },
+  "Peru": {
+    "agents": [
+      {
+        "name": "Cusco Tours",
+        "rating": 4.9,
+        "tours": [
+          {"name": "Machu Picchu Tour", "duration": "Full day", "price": 180},
+          {"name": "Sacred Valley Tour", "duration": "8 hours", "price": 65},
+          {"name": "Rainbow Mountain Trek", "duration": "Full day", "price": 75}
+        ]
+      },
+      {
+        "name": "Lima Guides",
+        "rating": 4.6,
+        "tours": [
+          {"name": "Food Tour", "duration": "4 hours", "price": 45},
+          {"name": "City Historical Tour", "duration": "3 hours", "price": 35},
+          {"name": "Paragliding Experience", "duration": "2 hours", "price": 80}
+        ]
+      }
+    ]
+  },
+  "UAE": {
+    "agents": [
+      {
+        "name": "Dubai Tours",
+        "rating": 4.9,
+        "tours": [
+          {"name": "Burj Khalifa & Dubai Mall", "duration": "4 hours", "price": 85},
+          {"name": "Desert Safari with BBQ", "duration": "6 hours", "price": 70},
+          {"name": "Dubai Marina Cruise", "duration": "2 hours", "price": 55}
+        ]
+      },
+      {
+        "name": "Abu Dhabi Explorers",
+        "rating": 4.8,
+        "tours": [
+          {"name": "Sheikh Zayed Mosque Tour", "duration": "3 hours", "price": 50},
+          {"name": "Ferrari World Experience", "duration": "5 hours", "price": 95},
+          {"name": "Louvre Abu Dhabi Tour", "duration": "3 hours", "price": 60}
+        ]
+      }
+    ]
+  }
+}

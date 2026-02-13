@@ -1,0 +1,10 @@
+streamlit==1.31.0
+reportlab==4.0.7
+langchain==0.1.0
+langgraph==0.0.20
+langchain-openai==0.0.5
+langchain-community==0.0.13
+faiss-cpu>=1.7.4
+openai==1.10.0
+python-dotenv==1.0.0
+geopy==2.4.1

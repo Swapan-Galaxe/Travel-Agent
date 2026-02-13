@@ -1,0 +1,107 @@
+{
+  "Thailand": {
+    "days": 6,
+    "budget": "low",
+    "cost_per_day": 40,
+    "highlights": "Beaches, Temples, Street Food",
+    "coords": [13.7563, 100.5018]
+  },
+  "Vietnam": {
+    "days": 7,
+    "budget": "low",
+    "cost_per_day": 35,
+    "highlights": "Culture, Nature, Cuisine",
+    "coords": [21.0285, 105.8542]
+  },
+  "Portugal": {
+    "days": 6,
+    "budget": "medium",
+    "cost_per_day": 70,
+    "highlights": "History, Beaches, Wine",
+    "coords": [38.7223, -9.1393]
+  },
+  "Greece": {
+    "days": 7,
+    "budget": "medium",
+    "cost_per_day": 75,
+    "highlights": "Islands, Ancient Sites, Food",
+    "coords": [37.9838, 23.7275]
+  },
+  "Mexico": {
+    "days": 6,
+    "budget": "low",
+    "cost_per_day": 50,
+    "highlights": "Beaches, Ruins, Culture",
+    "coords": [19.4326, -99.1332]
+  },
+  "Poland": {
+    "days": 6,
+    "budget": "low",
+    "cost_per_day": 45,
+    "highlights": "History, Architecture, Food",
+    "coords": [52.2297, 21.0122]
+  },
+  "Turkey": {
+    "days": 7,
+    "budget": "low",
+    "cost_per_day": 40,
+    "highlights": "History, Bazaars, Cuisine",
+    "coords": [41.0082, 28.9784]
+  },
+  "Czech Republic": {
+    "days": 6,
+    "budget": "medium",
+    "cost_per_day": 60,
+    "highlights": "Architecture, Beer, Castles",
+    "coords": [50.0755, 14.4378]
+  },
+  "Indonesia": {
+    "days": 7,
+    "budget": "low",
+    "cost_per_day": 35,
+    "highlights": "Beaches, Temples, Nature",
+    "coords": [-6.2088, 106.8456]
+  },
+  "Hungary": {
+    "days": 6,
+    "budget": "low",
+    "cost_per_day": 50,
+    "highlights": "Thermal Baths, Architecture, Wine",
+    "coords": [47.4979, 19.0402]
+  },
+  "Morocco": {
+    "days": 7,
+    "budget": "low",
+    "cost_per_day": 45,
+    "highlights": "Deserts, Markets, Culture",
+    "coords": [33.9716, -6.8498]
+  },
+  "Colombia": {
+    "days": 7,
+    "budget": "low",
+    "cost_per_day": 40,
+    "highlights": "Coffee, Nature, Colonial Cities",
+    "coords": [4.7110, -74.0721]
+  },
+  "Spain": {
+    "days": 7,
+    "budget": "medium",
+    "cost_per_day": 80,
+    "highlights": "Culture, Beaches, Cuisine",
+    "coords": [40.4168, -3.7038]
+  },
+  "Croatia": {
+    "days": 6,
+    "budget": "medium",
+    "cost_per_day": 65,
+    "highlights": "Coast, Islands, History",
+    "coords": [45.8150, 15.9819]
+  },
+  "Peru": {
+    "days": 7,
+    "budget": "medium",
+    "cost_per_day": 50,
+    "highlights": "Machu Picchu, Cuisine, Nature",
+    "coords": [-12.0464, -77.0428]
+  }
+}

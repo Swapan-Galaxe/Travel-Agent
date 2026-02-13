@@ -1,0 +1,207 @@
+{
+  "Thailand": {
+    "hotels": [
+      {"name": "Bangkok Luxury Hotel", "city": "Bangkok", "type": "5-Star", "price_per_night": 120, "rating": 4.8, "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400"},
+      {"name": "Mandarin Oriental Bangkok", "city": "Bangkok", "type": "5-Star", "price_per_night": 200, "rating": 4.9, "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=400"},
+      {"name": "The Peninsula Bangkok", "city": "Bangkok", "type": "5-Star", "price_per_night": 180, "rating": 4.9, "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400"},
+      {"name": "Anantara Siam Bangkok", "city": "Bangkok", "type": "5-Star", "price_per_night": 160, "rating": 4.8},
+      {"name": "Banyan Tree Phuket", "city": "Phuket", "type": "5-Star", "price_per_night": 220, "rating": 4.9},
+      {"name": "Six Senses Phuket", "city": "Phuket", "type": "5-Star", "price_per_night": 250, "rating": 5.0},
+      {"name": "Four Seasons Chiang Mai", "city": "Chiang Mai", "type": "5-Star", "price_per_night": 190, "rating": 4.9},
+      {"name": "Rayavadee Krabi", "city": "Krabi", "type": "5-Star", "price_per_night": 240, "rating": 4.9},
+      {"name": "Centara Grand Hua Hin", "city": "Hua Hin", "type": "5-Star", "price_per_night": 140, "rating": 4.7},
+      {"name": "InterContinental Pattaya", "city": "Pattaya", "type": "5-Star", "price_per_night": 150, "rating": 4.8},
+      {"name": "Rosewood Phuket", "city": "Phuket", "type": "5-Star", "price_per_night": 280, "rating": 5.0},
+      {"name": "Capella Bangkok", "city": "Bangkok", "type": "5-Star", "price_per_night": 210, "rating": 4.9},
+      {"name": "Amanpuri Phuket", "city": "Phuket", "type": "5-Star", "price_per_night": 300, "rating": 5.0},
+      {"name": "The Siam Bangkok", "city": "Bangkok", "type": "5-Star", "price_per_night": 170, "rating": 4.8},
+      {"name": "Anantara Golden Triangle", "city": "Chiang Rai", "type": "5-Star", "price_per_night": 230, "rating": 4.9},
+      {"name": "Phuket Beach Resort", "city": "Phuket", "type": "4-Star", "price_per_night": 80, "rating": 4.6},
+      {"name": "Chiang Mai Riverside", "city": "Chiang Mai", "type": "4-Star", "price_per_night": 65, "rating": 4.5},
+      {"name": "Novotel Bangkok", "city": "Bangkok", "type": "4-Star", "price_per_night": 70, "rating": 4.5},
+      {"name": "Holiday Inn Phuket", "city": "Phuket", "type": "4-Star", "price_per_night": 75, "rating": 4.6},
+      {"name": "Mercure Pattaya", "city": "Pattaya", "type": "4-Star", "price_per_night": 60, "rating": 4.4},
+      {"name": "Amari Hua Hin", "city": "Hua Hin", "type": "4-Star", "price_per_night": 85, "rating": 4.6},
+      {"name": "Centara Krabi", "city": "Krabi", "type": "4-Star", "price_per_night": 90, "rating": 4.7},
+      {"name": "Pullman Bangkok", "city": "Bangkok", "type": "4-Star", "price_per_night": 95, "rating": 4.6},
+      {"name": "Courtyard Phuket", "city": "Phuket", "type": "4-Star", "price_per_night": 70, "rating": 4.5},
+      {"name": "Eastin Grand Sathorn", "city": "Bangkok", "type": "4-Star", "price_per_night": 65, "rating": 4.5},
+      {"name": "Deevana Patong", "city": "Phuket", "type": "4-Star", "price_per_night": 55, "rating": 4.4},
+      {"name": "Duangtawan Chiang Mai", "city": "Chiang Mai", "type": "4-Star", "price_per_night": 50, "rating": 4.3},
+      {"name": "Ibis Styles Bangkok", "city": "Bangkok", "type": "4-Star", "price_per_night": 60, "rating": 4.4},
+      {"name": "Best Western Phuket", "city": "Phuket", "type": "4-Star", "price_per_night": 65, "rating": 4.5},
+      {"name": "Ramada Pattaya", "city": "Pattaya", "type": "4-Star", "price_per_night": 55, "rating": 4.3},
+      {"name": "Budget Inn Bangkok", "city": "Bangkok", "type": "3-Star", "price_per_night": 35, "rating": 4.2},
+      {"name": "Pattaya Beach Inn", "city": "Pattaya", "type": "3-Star", "price_per_night": 40, "rating": 4.1},
+      {"name": "Lub d Bangkok", "city": "Bangkok", "type": "3-Star", "price_per_night": 30, "rating": 4.3},
+      {"name": "Nap Patong", "city": "Phuket", "type": "3-Star", "price_per_night": 35, "rating": 4.2},
+      {"name": "Chiang Mai Gate Hotel", "city": "Chiang Mai", "type": "3-Star", "price_per_night": 25, "rating": 4.0},
+      {"name": "Red Planet Bangkok", "city": "Bangkok", "type": "3-Star", "price_per_night": 28, "rating": 4.1},
+      {"name": "Tune Hotel Pattaya", "city": "Pattaya", "type": "3-Star", "price_per_night": 32, "rating": 4.0},
+      {"name": "Ibis Budget Phuket", "city": "Phuket", "type": "3-Star", "price_per_night": 38, "rating": 4.2},
+      {"name": "The Bedrooms Boutique", "city": "Bangkok", "type": "3-Star", "price_per_night": 33, "rating": 4.1},
+      {"name": "Krabi City Hotel", "city": "Krabi", "type": "3-Star", "price_per_night": 30, "rating": 4.0},
+      {"name": "Hua Hin Loft", "city": "Hua Hin", "type": "3-Star", "price_per_night": 35, "rating": 4.1},
+      {"name": "Chillax Resort Bangkok", "city": "Bangkok", "type": "3-Star", "price_per_night": 40, "rating": 4.2},
+      {"name": "Phuket 346", "city": "Phuket", "type": "3-Star", "price_per_night": 28, "rating": 4.0},
+      {"name": "Baan Saladaeng", "city": "Bangkok", "type": "3-Star", "price_per_night": 36, "rating": 4.1},
+      {"name": "Chiang Mai Budget Stay", "city": "Chiang Mai", "type": "3-Star", "price_per_night": 22, "rating": 3.9}
+    ]
+  },
+  "Vietnam": {
+    "hotels": [
+      {"name": "Hanoi Grand Hotel", "city": "Hanoi", "type": "5-Star", "price_per_night": 100, "rating": 4.7},
+      {"name": "InterContinental Hanoi", "city": "Hanoi", "type": "5-Star", "price_per_night": 130, "rating": 4.8},
+      {"name": "Saigon City Hotel", "city": "Ho Chi Minh", "type": "4-Star", "price_per_night": 65, "rating": 4.5},
+      {"name": "Da Nang Beach Resort", "city": "Da Nang", "type": "4-Star", "price_per_night": 70, "rating": 4.6},
+      {"name": "Budget Stay Hanoi", "city": "Hanoi", "type": "3-Star", "price_per_night": 30, "rating": 4.3},
+      {"name": "Hoi An Budget Inn", "city": "Hoi An", "type": "3-Star", "price_per_night": 25, "rating": 4.2}
+    ]
+  },
+  "Portugal": {
+    "hotels": [
+      {"name": "Lisbon Palace Hotel", "city": "Lisbon", "type": "5-Star", "price_per_night": 150, "rating": 4.9},
+      {"name": "Porto Riverside Hotel", "city": "Porto", "type": "4-Star", "price_per_night": 90, "rating": 4.6},
+      {"name": "Lisbon Budget Inn", "city": "Lisbon", "type": "3-Star", "price_per_night": 50, "rating": 4.4}
+    ]
+  },
+  "Greece": {
+    "hotels": [
+      {"name": "Athens Acropolis Hotel", "city": "Athens", "type": "5-Star", "price_per_night": 140, "rating": 4.8},
+      {"name": "Santorini View Hotel", "city": "Santorini", "type": "4-Star", "price_per_night": 110, "rating": 4.7},
+      {"name": "Athens Budget Stay", "city": "Athens", "type": "3-Star", "price_per_night": 55, "rating": 4.3}
+    ]
+  },
+  "Mexico": {
+    "hotels": [
+      {"name": "Cancun Beach Resort", "city": "Cancun", "type": "5-Star", "price_per_night": 130, "rating": 4.7},
+      {"name": "Tulum Eco Hotel", "city": "Tulum", "type": "4-Star", "price_per_night": 85, "rating": 4.6},
+      {"name": "Mexico City Inn", "city": "Mexico City", "type": "3-Star", "price_per_night": 40, "rating": 4.2}
+    ]
+  },
+  "Poland": {
+    "hotels": [
+      {"name": "Krakow Grand Hotel", "city": "Krakow", "type": "5-Star", "price_per_night": 110, "rating": 4.7},
+      {"name": "Warsaw City Hotel", "city": "Warsaw", "type": "4-Star", "price_per_night": 70, "rating": 4.5},
+      {"name": "Budget Stay Krakow", "city": "Krakow", "type": "3-Star", "price_per_night": 35, "rating": 4.3}
+    ]
+  },
+  "Turkey": {
+    "hotels": [
+      {"name": "Istanbul Bosphorus Hotel", "city": "Istanbul", "type": "5-Star", "price_per_night": 125, "rating": 4.8},
+      {"name": "Four Seasons Istanbul", "city": "Istanbul", "type": "5-Star", "price_per_night": 180, "rating": 4.9},
+      {"name": "Cappadocia Cave Hotel", "city": "Cappadocia", "type": "4-Star", "price_per_night": 75, "rating": 4.7},
+      {"name": "Antalya Beach Resort", "city": "Antalya", "type": "4-Star", "price_per_night": 85, "rating": 4.6},
+      {"name": "Istanbul Budget Inn", "city": "Istanbul", "type": "3-Star", "price_per_night": 30, "rating": 4.2},
+      {"name": "Ankara City Stay", "city": "Ankara", "type": "3-Star", "price_per_night": 35, "rating": 4.1}
+    ]
+  },
+  "Czech Republic": {
+    "hotels": [
+      {"name": "Prague Castle Hotel", "city": "Prague", "type": "5-Star", "price_per_night": 135, "rating": 4.8},
+      {"name": "Old Town Hotel Prague", "city": "Prague", "type": "4-Star", "price_per_night": 80, "rating": 4.6},
+      {"name": "Prague Budget Stay", "city": "Prague", "type": "3-Star", "price_per_night": 45, "rating": 4.3}
+    ]
+  },
+  "Indonesia": {
+    "hotels": [
+      {"name": "Bali Luxury Resort", "city": "Bali", "type": "5-Star", "price_per_night": 115, "rating": 4.9},
+      {"name": "The Mulia Bali", "city": "Bali", "type": "5-Star", "price_per_night": 150, "rating": 5.0},
+      {"name": "Ubud Jungle Hotel", "city": "Ubud", "type": "4-Star", "price_per_night": 70, "rating": 4.6},
+      {"name": "Jakarta Grand Hotel", "city": "Jakarta", "type": "4-Star", "price_per_night": 60, "rating": 4.5},
+      {"name": "Bali Budget Inn", "city": "Bali", "type": "3-Star", "price_per_night": 25, "rating": 4.2},
+      {"name": "Yogyakarta Stay", "city": "Yogyakarta", "type": "3-Star", "price_per_night": 20, "rating": 4.0}
+    ]
+  },
+  "Hungary": {
+    "hotels": [
+      {"name": "Budapest Danube Hotel", "city": "Budapest", "type": "5-Star", "price_per_night": 120, "rating": 4.7},
+      {"name": "Thermal Spa Hotel", "city": "Budapest", "type": "4-Star", "price_per_night": 75, "rating": 4.6},
+      {"name": "Budapest Budget Stay", "city": "Budapest", "type": "3-Star", "price_per_night": 40, "rating": 4.3}
+    ]
+  },
+  "Morocco": {
+    "hotels": [
+      {"name": "Marrakech Riad Luxury", "city": "Marrakech", "type": "5-Star", "price_per_night": 110, "rating": 4.8},
+      {"name": "Fes Medina Hotel", "city": "Fes", "type": "4-Star", "price_per_night": 65, "rating": 4.5},
+      {"name": "Marrakech Budget Inn", "city": "Marrakech", "type": "3-Star", "price_per_night": 35, "rating": 4.2}
+    ]
+  },
+  "Colombia": {
+    "hotels": [
+      {"name": "Cartagena Colonial Hotel", "city": "Cartagena", "type": "5-Star", "price_per_night": 105, "rating": 4.7},
+      {"name": "Bogota City Hotel", "city": "Bogota", "type": "4-Star", "price_per_night": 60, "rating": 4.5},
+      {"name": "Medellin Budget Stay", "city": "Medellin", "type": "3-Star", "price_per_night": 30, "rating": 4.2}
+    ]
+  },
+  "Spain": {
+    "hotels": [
+      {"name": "Barcelona Gaudi Hotel", "city": "Barcelona", "type": "5-Star", "price_per_night": 160, "rating": 4.9},
+      {"name": "Madrid Centro Hotel", "city": "Madrid", "type": "4-Star", "price_per_night": 95, "rating": 4.6},
+      {"name": "Barcelona Budget Inn", "city": "Barcelona", "type": "3-Star", "price_per_night": 55, "rating": 4.3}
+    ]
+  },
+  "Croatia": {
+    "hotels": [
+      {"name": "Dubrovnik Sea View Hotel", "city": "Dubrovnik", "type": "5-Star", "price_per_night": 145, "rating": 4.8},
+      {"name": "Split Coastal Hotel", "city": "Split", "type": "4-Star", "price_per_night": 85, "rating": 4.6},
+      {"name": "Zagreb Budget Stay", "city": "Zagreb", "type": "3-Star", "price_per_night": 45, "rating": 4.3}
+    ]
+  },
+  "Peru": {
+    "hotels": [
+      {"name": "Lima Ocean View Hotel", "city": "Lima", "type": "5-Star", "price_per_night": 125, "rating": 4.7},
+      {"name": "Cusco Mountain Hotel", "city": "Cusco", "type": "4-Star", "price_per_night": 70, "rating": 4.6},
+      {"name": "Lima Budget Inn", "city": "Lima", "type": "3-Star", "price_per_night": 35, "rating": 4.2}
+    ]
+  },
+  "UAE": {
+    "hotels": [
+      {"name": "Burj Al Arab Jumeirah", "city": "Dubai", "type": "5-Star", "price_per_night": 350, "rating": 5.0, "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400"},
+      {"name": "Atlantis The Palm", "city": "Dubai", "type": "5-Star", "price_per_night": 280, "rating": 4.9, "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=400"},
+      {"name": "Emirates Palace Abu Dhabi", "city": "Abu Dhabi", "type": "5-Star", "price_per_night": 320, "rating": 4.9, "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400"},
+      {"name": "Armani Hotel Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 300, "rating": 4.8},
+      {"name": "Palazzo Versace Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 290, "rating": 4.9},
+      {"name": "Jumeirah Al Qasr", "city": "Dubai", "type": "5-Star", "price_per_night": 310, "rating": 4.9},
+      {"name": "The Ritz-Carlton Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 270, "rating": 4.8},
+      {"name": "Four Seasons Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 260, "rating": 4.8},
+      {"name": "St. Regis Abu Dhabi", "city": "Abu Dhabi", "type": "5-Star", "price_per_night": 280, "rating": 4.8},
+      {"name": "Waldorf Astoria Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 295, "rating": 4.9},
+      {"name": "Raffles Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 275, "rating": 4.8},
+      {"name": "Park Hyatt Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 265, "rating": 4.8},
+      {"name": "Mandarin Oriental Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 285, "rating": 4.9},
+      {"name": "Bulgari Resort Dubai", "city": "Dubai", "type": "5-Star", "price_per_night": 330, "rating": 5.0},
+      {"name": "The Address Downtown", "city": "Dubai", "type": "5-Star", "price_per_night": 255, "rating": 4.7},
+      {"name": "Jumeirah Beach Hotel", "city": "Dubai", "type": "4-Star", "price_per_night": 180, "rating": 4.7},
+      {"name": "Yas Island Hotel", "city": "Abu Dhabi", "type": "4-Star", "price_per_night": 150, "rating": 4.6},
+      {"name": "Hilton Dubai Jumeirah", "city": "Dubai", "type": "4-Star", "price_per_night": 160, "rating": 4.6},
+      {"name": "Sheraton Dubai Mall", "city": "Dubai", "type": "4-Star", "price_per_night": 140, "rating": 4.5},
+      {"name": "Crowne Plaza Dubai", "city": "Dubai", "type": "4-Star", "price_per_night": 135, "rating": 4.5},
+      {"name": "Radisson Blu Dubai", "city": "Dubai", "type": "4-Star", "price_per_night": 145, "rating": 4.6},
+      {"name": "Marriott Al Jaddaf", "city": "Dubai", "type": "4-Star", "price_per_night": 130, "rating": 4.5},
+      {"name": "Novotel Dubai Al Barsha", "city": "Dubai", "type": "4-Star", "price_per_night": 125, "rating": 4.4},
+      {"name": "Hyatt Regency Dubai", "city": "Dubai", "type": "4-Star", "price_per_night": 155, "rating": 4.6},
+      {"name": "Millennium Place Marina", "city": "Dubai", "type": "4-Star", "price_per_night": 140, "rating": 4.5},
+      {"name": "Sofitel Dubai Downtown", "city": "Dubai", "type": "4-Star", "price_per_night": 165, "rating": 4.7},
+      {"name": "Doubletree by Hilton", "city": "Dubai", "type": "4-Star", "price_per_night": 120, "rating": 4.4},
+      {"name": "Centro Barsha", "city": "Dubai", "type": "4-Star", "price_per_night": 110, "rating": 4.3},
+      {"name": "Holiday Inn Dubai", "city": "Dubai", "type": "4-Star", "price_per_night": 115, "rating": 4.4},
+      {"name": "Aloft Palm Jumeirah", "city": "Dubai", "type": "4-Star", "price_per_night": 135, "rating": 4.5},
+      {"name": "Rove Downtown Dubai", "city": "Dubai", "type": "3-Star", "price_per_night": 90, "rating": 4.4},
+      {"name": "Ibis Dubai Mall", "city": "Dubai", "type": "3-Star", "price_per_night": 80, "rating": 4.3},
+      {"name": "Premier Inn Dubai", "city": "Dubai", "type": "3-Star", "price_per_night": 75, "rating": 4.2},
+      {"name": "Citymax Bur Dubai", "city": "Dubai", "type": "3-Star", "price_per_night": 70, "rating": 4.1},
+      {"name": "Ibis Styles Dragon Mart", "city": "Dubai", "type": "3-Star", "price_per_night": 65, "rating": 4.0},
+      {"name": "Hampton by Hilton", "city": "Dubai", "type": "3-Star", "price_per_night": 85, "rating": 4.3},
+      {"name": "Holiday Inn Express", "city": "Dubai", "type": "3-Star", "price_per_night": 78, "rating": 4.2},
+      {"name": "Ibis Al Rigga", "city": "Dubai", "type": "3-Star", "price_per_night": 72, "rating": 4.1},
+      {"name": "Rove Trade Centre", "city": "Dubai", "type": "3-Star", "price_per_night": 88, "rating": 4.4},
+      {"name": "Citymax Sharjah", "city": "Sharjah", "type": "3-Star", "price_per_night": 60, "rating": 4.0},
+      {"name": "Ibis Abu Dhabi Gate", "city": "Abu Dhabi", "type": "3-Star", "price_per_night": 75, "rating": 4.2},
+      {"name": "Centro Al Manhal", "city": "Abu Dhabi", "type": "3-Star", "price_per_night": 82, "rating": 4.3},
+      {"name": "Rove La Mer Beach", "city": "Dubai", "type": "3-Star", "price_per_night": 95, "rating": 4.5},
+      {"name": "Ibis One Central", "city": "Dubai", "type": "3-Star", "price_per_night": 85, "rating": 4.3},
+      {"name": "Citymax Aswan", "city": "Dubai", "type": "3-Star", "price_per_night": 68, "rating": 4.1}
+    ]
+  }
+}

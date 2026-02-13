@@ -1,0 +1,87 @@
+{
+  "Thailand": {
+    "from_delhi": [
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Bangkok BKK", "duration": "4h 15m", "price": 250, "type": "Non-stop", "distance_km": 2950, "timings": [{"depart": "06:00", "arrive": "12:15"}, {"depart": "14:30", "arrive": "20:45"}, {"depart": "22:00", "arrive": "04:15+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Bangkok BKK", "duration": "4h 20m", "price": 220, "type": "Non-stop", "distance_km": 2950, "timings": [{"depart": "08:30", "arrive": "14:50"}, {"depart": "16:00", "arrive": "22:20"}]},
+      {"airline": "Thai Airways", "departure": "Delhi DEL", "arrival": "Phuket HKT", "duration": "4h 45m", "price": 280, "type": "Non-stop", "distance_km": 3100, "timings": [{"depart": "10:00", "arrive": "16:45"}, {"depart": "18:30", "arrive": "01:15+1"}]}
+    ]
+  },
+  "Vietnam": {
+    "from_delhi": [
+      {"airline": "VietJet Air", "departure": "Delhi DEL", "arrival": "Hanoi HAN", "duration": "4h 30m", "price": 240, "type": "Non-stop", "distance_km": 3200, "timings": [{"depart": "07:00", "arrive": "13:30"}, {"depart": "15:00", "arrive": "21:30"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Ho Chi Minh SGN", "duration": "5h 00m", "price": 270, "type": "Non-stop", "distance_km": 3650, "timings": [{"depart": "09:00", "arrive": "16:00"}, {"depart": "20:00", "arrive": "03:00+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Hanoi HAN", "duration": "4h 25m", "price": 230, "type": "Non-stop", "distance_km": 3200, "timings": [{"depart": "11:30", "arrive": "17:55"}]}
+    ]
+  },
+  "Turkey": {
+    "from_delhi": [
+      {"airline": "Turkish Airlines", "departure": "Delhi DEL", "arrival": "Istanbul IST", "duration": "6h 30m", "price": 380, "type": "Non-stop", "distance_km": 4800, "timings": [{"depart": "02:00", "arrive": "06:30"}, {"depart": "13:00", "arrive": "17:30"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Istanbul IST", "duration": "6h 45m", "price": 400, "type": "Non-stop", "distance_km": 4800, "timings": [{"depart": "23:00", "arrive": "05:45+1"}]}
+    ]
+  },
+  "Indonesia": {
+    "from_delhi": [
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Bali DPS", "duration": "7h 15m", "price": 320, "type": "1-stop", "distance_km": 4900, "timings": [{"depart": "05:00", "arrive": "18:15"}, {"depart": "19:00", "arrive": "08:15+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Jakarta CGK", "duration": "6h 45m", "price": 300, "type": "1-stop", "distance_km": 4600, "timings": [{"depart": "12:00", "arrive": "00:45+1"}]}
+    ]
+  },
+  "UAE": {
+    "from_delhi": [
+      {"airline": "Emirates", "departure": "Delhi DEL", "arrival": "Dubai DXB", "duration": "3h 30m", "price": 200, "type": "Non-stop", "distance_km": 2200, "timings": [{"depart": "03:00", "arrive": "05:30"}, {"depart": "08:00", "arrive": "10:30"}, {"depart": "14:00", "arrive": "16:30"}, {"depart": "21:00", "arrive": "23:30"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Dubai DXB", "duration": "3h 25m", "price": 180, "type": "Non-stop", "distance_km": 2200, "timings": [{"depart": "06:30", "arrive": "08:55"}, {"depart": "17:00", "arrive": "19:25"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Dubai DXB", "duration": "3h 35m", "price": 170, "type": "Non-stop", "distance_km": 2200, "timings": [{"depart": "10:00", "arrive": "12:35"}, {"depart": "19:30", "arrive": "22:05"}]}
+    ]
+  },
+  "Singapore": {
+    "from_delhi": [
+      {"airline": "Singapore Airlines", "departure": "Delhi DEL", "arrival": "Singapore SIN", "duration": "5h 30m", "price": 280, "type": "Non-stop", "distance_km": 4100, "timings": [{"depart": "07:30", "arrive": "15:00"}, {"depart": "23:00", "arrive": "06:30+1"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Singapore SIN", "duration": "5h 40m", "price": 260, "type": "Non-stop", "distance_km": 4100, "timings": [{"depart": "11:00", "arrive": "18:40"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Singapore SIN", "duration": "5h 35m", "price": 250, "type": "Non-stop", "distance_km": 4100, "timings": [{"depart": "16:00", "arrive": "23:35"}]}
+    ]
+  },
+  "Malaysia": {
+    "from_delhi": [
+      {"airline": "Malaysia Airlines", "departure": "Delhi DEL", "arrival": "Kuala Lumpur KUL", "duration": "5h 15m", "price": 240, "type": "Non-stop", "distance_km": 3900, "timings": [{"depart": "08:00", "arrive": "15:15"}, {"depart": "22:30", "arrive": "05:45+1"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Kuala Lumpur KUL", "duration": "5h 20m", "price": 230, "type": "Non-stop", "distance_km": 3900, "timings": [{"depart": "13:00", "arrive": "20:20"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Kuala Lumpur KUL", "duration": "5h 25m", "price": 220, "type": "Non-stop", "distance_km": 3900, "timings": [{"depart": "18:00", "arrive": "01:25+1"}]}
+    ]
+  },
+  "Sri Lanka": {
+    "from_delhi": [
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Colombo CMB", "duration": "3h 15m", "price": 150, "type": "Non-stop", "distance_km": 2400, "timings": [{"depart": "06:00", "arrive": "10:15"}, {"depart": "14:00", "arrive": "18:15"}, {"depart": "21:00", "arrive": "01:15+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Colombo CMB", "duration": "3h 20m", "price": 140, "type": "Non-stop", "distance_km": 2400, "timings": [{"depart": "09:30", "arrive": "13:50"}, {"depart": "17:00", "arrive": "21:20"}]},
+      {"airline": "SriLankan Airlines", "departure": "Delhi DEL", "arrival": "Colombo CMB", "duration": "3h 10m", "price": 160, "type": "Non-stop", "distance_km": 2400, "timings": [{"depart": "11:00", "arrive": "15:10"}, {"depart": "23:30", "arrive": "03:40+1"}]}
+    ]
+  },
+  "Nepal": {
+    "from_delhi": [
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Kathmandu KTM", "duration": "1h 30m", "price": 100, "type": "Non-stop", "distance_km": 800, "timings": [{"depart": "06:00", "arrive": "07:30"}, {"depart": "10:00", "arrive": "11:30"}, {"depart": "14:00", "arrive": "15:30"}, {"depart": "18:00", "arrive": "19:30"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Kathmandu KTM", "duration": "1h 25m", "price": 90, "type": "Non-stop", "distance_km": 800, "timings": [{"depart": "07:30", "arrive": "08:55"}, {"depart": "12:00", "arrive": "13:25"}, {"depart": "16:30", "arrive": "17:55"}]},
+      {"airline": "Nepal Airlines", "departure": "Delhi DEL", "arrival": "Kathmandu KTM", "duration": "1h 35m", "price": 110, "type": "Non-stop", "distance_km": 800, "timings": [{"depart": "09:00", "arrive": "10:35"}, {"depart": "15:00", "arrive": "16:35"}]}
+    ]
+  },
+  "Maldives": {
+    "from_delhi": [
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Male MLE", "duration": "4h 00m", "price": 280, "type": "Non-stop", "distance_km": 2850, "timings": [{"depart": "08:00", "arrive": "13:00"}, {"depart": "20:00", "arrive": "01:00+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Male MLE", "duration": "4h 10m", "price": 260, "type": "Non-stop", "distance_km": 2850, "timings": [{"depart": "12:00", "arrive": "17:10"}, {"depart": "23:00", "arrive": "04:10+1"}]}
+    ]
+  },
+  "Oman": {
+    "from_delhi": [
+      {"airline": "Oman Air", "departure": "Delhi DEL", "arrival": "Muscat MCT", "duration": "3h 15m", "price": 180, "type": "Non-stop", "distance_km": 2100, "timings": [{"depart": "04:00", "arrive": "06:15"}, {"depart": "15:00", "arrive": "17:15"}, {"depart": "22:00", "arrive": "00:15+1"}]},
+      {"airline": "Air India", "departure": "Delhi DEL", "arrival": "Muscat MCT", "duration": "3h 20m", "price": 190, "type": "Non-stop", "distance_km": 2100, "timings": [{"depart": "10:00", "arrive": "12:20"}, {"depart": "19:00", "arrive": "21:20"}]}
+    ]
+  },
+  "Qatar": {
+    "from_delhi": [
+      {"airline": "Qatar Airways", "departure": "Delhi DEL", "arrival": "Doha DOH", "duration": "4h 00m", "price": 220, "type": "Non-stop", "distance_km": 2600, "timings": [{"depart": "03:00", "arrive": "05:00"}, {"depart": "09:00", "arrive": "11:00"}, {"depart": "16:00", "arrive": "18:00"}, {"depart": "22:00", "arrive": "00:00+1"}]},
+      {"airline": "IndiGo", "departure": "Delhi DEL", "arrival": "Doha DOH", "duration": "4h 10m", "price": 200, "type": "Non-stop", "distance_km": 2600, "timings": [{"depart": "12:00", "arrive": "14:10"}, {"depart": "20:00", "arrive": "22:10"}]}
+    ]
+  },
+  "Bhutan": {
+    "from_delhi": [
+      {"airline": "Druk Air", "departure": "Delhi DEL", "arrival": "Paro PBH", "duration": "2h 30m", "price": 250, "type": "Non-stop", "distance_km": 1300, "timings": [{"depart": "07:00", "arrive": "09:30"}, {"depart": "14:00", "arrive": "16:30"}]},
+      {"airline": "Bhutan Airlines", "departure": "Delhi DEL", "arrival": "Paro PBH", "duration": "2h 35m", "price": 260, "type": "Non-stop", "distance_km": 1300, "timings": [{"depart": "10:00", "arrive": "12:35"}]}
+    ]
+  }
+}
